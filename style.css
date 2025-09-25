@@ -1,0 +1,48 @@
+.Container{
+
+height: 100vh;
+width: 100vw;
+background-color: rgba(138, 90, 31, 0.292);
+display: flex;
+overflow-x: none;}
+
+
+
+.navbox{
+    height: 100px;
+    width: 100%;
+    border: 2px solid black ;
+    border-radius: 20px;
+    align-items: center;
+    background-color: antiquewhite;
+   display:flex;
+}
+
+#listitem{
+    justify-content: right;
+    text-decoration: none;
+    display: flex;
+}
+
+
+
+#listitem p{
+    font-size: 2.1rem;
+    color: white;
+  
+}
+
+.div{
+    font-size: 2.1rem;
+}
+
+
+
+.navbox #listitem{
+    text-decoration: none;}
+
+
+#listitem.div{
+    text-decoration: none;
+    justify-content: space-between;
+}
